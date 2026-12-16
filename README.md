@@ -14,7 +14,7 @@
 
 ---
 
-## Why I Work on This
+## About Me
 
 I am an undergraduate Linguistics student at Kursk State University, originally from Sylhet, Bangladesh. Growing up with Sylheti (`syl`) as my mother tongue, I saw early on how rarely low-resource languages and traditional scripts like **Syloti Nagri (`U+A800–U+A82F`)** appear in modern NLP—and when they do, they are often mislabeled or flattened into standard varieties.
 
